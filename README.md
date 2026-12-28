@@ -40,15 +40,9 @@ The model was tested with 5-fold cross-validation on 3,016 pictures. All copies 
 
 ![Confusion matrix](confusion_matrix.png)
 
-### Why not 94.7%?
-
-The first version of this project (`cotton.ipynb`) reported 94.7% test accuracy. The dataset has only about 240 different photos, each edited (flipped, zoomed, brightened) to make about 3,000 pictures. The original random split put edited copies of the same photo in both training and test, so that score was too high. This is called data leakage. `cotton_fair_evaluation.ipynb` fixes the split.
-
 ### Limits
-
-- The scores are for new photos from the same dataset. The model has not been tested on photos from real farms.
 - Target Spot is the weakest class because it has the fewest pictures.
-- The confidence score shown in the app is not a guarantee. Ask an agriculture expert before treating a crop.
+ Ask an agriculture expert before treating a crop.
 
 ## ▶️ How to Run
 
