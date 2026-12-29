@@ -4,7 +4,13 @@ from tensorflow.keras.models import load_model
 import numpy as np
 from PIL import Image
 
-model = load_model('cotton_disease_model.h5')
+@st.cache_resource(show_spinner="Loading the model...")
+def get_model():
+    """Load the model once and share it between all visitors."""
+    return load_model('cotton_disease_model.h5', compile=False)
+
+
+model = get_model()
 
 
 class_info = {
@@ -172,9 +178,7 @@ if option == "Upload an image":
         st.image(uploaded_file, caption='🖼️ Uploaded Image', use_container_width=True)
 
         if st.button('🔍 Predict'):
-            with open("temp_image.jpg", "wb") as f:
-                f.write(uploaded_file.getbuffer())
-            class_name, conf = predict("temp_image.jpg")
+            class_name, conf = predict(uploaded_file)
 
             col1, col2 = st.columns([2, 1])
             with col1:
@@ -196,9 +200,7 @@ elif option == "Use webcam":
         st.image(img, caption='🖼️ Captured Image', use_container_width=True)
 
         if st.button('🔍 Predict'):
-            with open("temp_image.jpg", "wb") as f:
-                f.write(img_file_buffer.getbuffer())
-            class_name, conf = predict("temp_image.jpg")
+            class_name, conf = predict(img_file_buffer)
 
             col1, col2 = st.columns([2, 1])
             with col1:
@@ -209,4 +211,4 @@ elif option == "Use webcam":
                 st.markdown("</div>", unsafe_allow_html=True)
                 
             with col2:
-                st.image(class_info[class_name]['image'], caption=f"{class_name}", use_column_width=True)
+                st.image(class_info[class_name]['image'], caption=f"{class_name}", use_container_width=True)
