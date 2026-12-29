@@ -1,6 +1,6 @@
 # 🌿 Cotton Disease Classifier
 
-An AI-powered web application that detects diseases in cotton plants using deep learning. Users can upload an image or capture one via webcam to instantly identify the disease and receive treatment recommendations.
+An AI-powered web application that classifies diseases in cotton plants using deep learning. Users can upload an image or capture one via webcam to instantly identify the disease and receive treatment recommendations.
 
 ## 🚀 Features
 
@@ -58,7 +58,7 @@ To train again, open `cotton_fair_evaluation.ipynb` in Google Colab with a GPU a
 ## 🏗️ Project Structure
 
 ```
-cotton-detection/
+cotton-disease-classification/
 │
 ├── app2.py                        # Streamlit web application
 ├── cotton_fair_evaluation.ipynb   # Training and fair evaluation
