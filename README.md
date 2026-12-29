@@ -1,5 +1,7 @@
 # 🌿 Cotton Disease Classifier
 
+**[Try it live](https://cotton-disease-classifier.streamlit.app)** (if the app is asleep, press the button to wake it and wait a moment)
+
 An AI-powered web application that classifies diseases in cotton plants using deep learning. Users can upload an image or capture one via webcam to instantly identify the disease and receive treatment recommendations.
 
 ## 🚀 Features
