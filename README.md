@@ -65,6 +65,7 @@ cotton-disease-classification/
 ├── app2.py                        # Streamlit web application
 ├── cotton_fair_evaluation.ipynb   # Training and fair evaluation
 ├── cotton_disease_model.h5        # Trained model used by the app
+├── images/                        # Example photos and drawings
 ├── confusion_matrix.png           # Results chart
 ├── cotton.ipynb                   # First version of the training notebook
 ├── requirements.txt               # Dependencies
@@ -73,7 +74,7 @@ cotton-disease-classification/
 
 ## 📁 Dataset
 
-[Cotton by apisinaturalist11 on Roboflow](https://universe.roboflow.com/apisinaturalist11/cotton-taeon), licensed under CC BY 4.0.
+[Cotton by apisinaturalist11 on Roboflow](https://universe.roboflow.com/apisinaturalist11/cotton-taeon), licensed under CC BY 4.0. The example photos in `images/` come from this dataset and were cropped. The two drawings were made for this app.
 
 <img width="1983" height="793" alt="gthubimg" src="https://github.com/user-attachments/assets/89d0d2a3-68e0-4f81-b1d2-4a3f92094610" />
 
